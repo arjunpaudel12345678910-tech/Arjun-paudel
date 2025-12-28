@@ -1,0 +1,5 @@
+✅ Login Form
+✅ Registration Form
+✅ Feedback Form
+✅ Admission Form
+✅ Payment Form UI
